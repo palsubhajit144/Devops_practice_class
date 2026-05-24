@@ -1,4 +1,4 @@
-This is a simple shell script.
+#This is a simple shell script.
 echo "Hello DevOps"
 date
 cal
